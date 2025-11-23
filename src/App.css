@@ -1,0 +1,82 @@
+.ui-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.ui-container button {
+  pointer-events: auto;
+  background: #5d4037;
+  color: #f5f5dc;
+  border: 2px solid #3e2723;
+  padding: 10px 20px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin: 10px;
+  font-family: inherit;
+}
+
+.ui-container button:hover {
+  background: #76c34e;
+  color: #000;
+}
+
+.song-selector {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.song-info {
+  text-align: center;
+  margin: 0 20px;
+  min-width: 300px;
+}
+
+.punishment-popup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: red;
+  padding: 40px;
+  border: 5px solid darkred;
+  animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(-51%, -51%) rotate(-1deg);
+  }
+
+  50% {
+    transform: translate(-49%, -49%) rotate(1deg);
+  }
+
+  100% {
+    transform: translate(-51%, -51%) rotate(-1deg);
+  }
+}
+
+.hud {
+  justify-content: flex-start;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.score {
+  font-size: 2rem;
+}
